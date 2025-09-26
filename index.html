@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToyLand</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">🧸 ToysLand</div>
+        <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./index.html">About Us</a></li>
+            <li class="dropdown">
+                <a href="#needs-section">Categories ▾</a>
+                <ul class="dropdown-menu">
+                    <li><a href="./puzzle.html">Puzzle Toys</a></li>
+                    <li><a href="./Magnetic .html">Magnetic Toys</a></li>
+                    <li><a href="./sand.html">Sand Toys</a></li>
+                    <li><a href="./art.html">Art & Craft</a></li>
+                    <li><a href="./motor.html">Motor Skills</a></li>
+                    <li><a href="./fun.html">Outdoor Fun</a></li>
+                </ul>
+            </li>
+
+            <li><a href="./index.html">Contact</a></li>
+            <li>
+                <a href="./cart.html" class="cart-icon">
+    🛒 Cart <span id="cart-count">0</span>
+  </a>
+            </li>
+            <li><a href="./login.html" class="login-btn">Login</a></li>
+            <li><a href="./regester.html" class="signup-btn">Sign Up</a></li>
+        </ul>
+    </nav>
+
+    <section id="hero-slider" class="hero-slider">
+        <!-- <div class="floating-toy float-up-down" style="top: 15%; left: 40px">
+            🧸
+        </div>
+
+        <div class="floating-toy float-rotate" style="top: 70%; left: 20px">
+            🧸
+        </div>
+
+        <div class="floating-toy float-up-down" style="top: 10%; right: 50px">
+            🧸
+        </div>
+
+        <div class="floating-toy float-rotate" style="top: 80%; right: 30px">
+            🧸
+        </div> -->
+
+        <button class="slider-btn prev-btn">❮</button>
+        <button class="slider-btn next-btn">❯</button>
+
+        <div class="slider">
+            <div class="slide active">
+                <img src="./imges/slider hero 1.jpeg" alt="Slide 1" />
+                <div class="caption">🎉 Big Toy Sale – Up to 50% OFF!</div>
+            </div>
+            <div class="slide">
+                <img src="./imges/slider hero 2.jpeg" alt="Slide 2" />
+                <div class="caption">🧸 Buy 2 Get 1 Free!</div>
+            </div>
+            <div class="slide">
+                <img src="./imges/slider hero 3.jpeg" alt="Slide 3" />
+                <div class="caption">🚀 Educational Toys – 30% OFF!</div>
+            </div>
+        </div>
+
+        <!-- ⚪ نقاط -->
+        <div class="dots">
+            <span class="dot active-dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+        <div class="stars-container"></div>
+
+    </section>
+    <!-- ----------------------------------------- -->
+    <section id="features-section" class="features-section">
+        <h2 class="section-title">✨ Why Choose Our Toy Store? ✨</h2>
+        <div class="features-container">
+            <div class="feature-box">
+                <div class="feature-icon">🚚</div>
+                <h3>Fast Shipping</h3>
+                <p>Your toys delivered within 48 hours anywhere!</p>
+            </div>
+            <div class="feature-box">
+                <div class="feature-icon">🎁</div>
+                <h3>Free Gift Wrapping</h3>
+                <p>Every order comes with beautiful free wrapping.</p>
+            </div>
+            <div class="feature-box">
+                <div class="feature-icon">🛡️</div>
+                <h3>Trusted Quality</h3>
+                <p>Our products are safe and certified for kids.</p>
+            </div>
+        </div>
+    </section>
+    <!-- ----------------------------------------------- -->
+    <section id="needs-section" class="needs-section">
+        <div class="needs-section-overlay">
+            <h2 class="needs-title">🧒 What Does Your Child Need? 🧒</h2>
+            <div class="needs-container">
+                <div class="need-box">
+                    <img src="./imges/رمل.jpeg" alt="Sand Toys" />
+                    <p>Sand Toys</p>
+                </div>
+                <div class="need-box">
+                    <img src="./imges/مغناطيس.jpg" alt="Magnetic Toys" />
+                    <p>Magnetic Toys</p>
+                </div>
+                <div class="need-box">
+                    <img src="./imges/بزل.jpg" alt="Puzzle Toys" />
+                    <p>Puzzle Toys</p>
+                </div>
+                <div class="need-box">
+                    <img src="./imges/رسم.jpg" alt="Art & Craft" />
+                    <p>Art & Craft</p>
+                </div>
+                <div class="need-box">
+                    <img src="./imges/متاهة.jpg" alt="Motor Skills Toys" />
+                    <p>Motor Skills</p>
+                </div>
+                <div class="need-box">
+                    <img src="./imges/المرح.jpg" alt="Outdoor Toys" />
+                    <p>Outdoor Fun</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- -------------------------------------------------- -->
+    <section class="bestsellers-section">
+        <h2 class="bestsellers-title">
+            🔥 Best-Selling Products & Customer Reviews 🔥
+        </h2>
+
+        <div class="carousel-wrapper">
+            <button class="scroll-btn left" onclick="scrollCarousel(this, -1)">
+          ❮
+        </button>
+
+            <div class="bestsellers-container" id="carousel">
+                <div class="product-box">
+                    <img src="./imges/مغناطيس2 (5).jpeg" alt="Magnetic Building Blocks" />
+                    <h3>Magnetic Building Blocks</h3>
+                    <p>⭐⭐⭐⭐☆ (4.5)</p>
+                    <blockquote>
+                        "My kids love building with these!" – Sarah M.
+                    </blockquote>
+                </div>
+                <div class="product-box">
+                    <img src="./imges/بزل2 (4).jpeg" alt="Animal Puzzle Set" />
+                    <h3>Animal Puzzle Set</h3>
+                    <p>⭐⭐⭐⭐⭐ (5.0)</p>
+                    <blockquote>"Perfect for toddlers." – Ahmed R.</blockquote>
+                </div>
+                <div class="product-box">
+                    <img src="./imges/رسم.jpg" alt="Art & Craft Kit" />
+                    <h3>Art & Craft Kit</h3>
+                    <p>⭐⭐⭐⭐☆ (4.3)</p>
+                    <blockquote>"So many creative tools!" – Emily T.</blockquote>
+                </div>
+                <div class="product-box">
+                    <img src="./imges/المرح2 (2).jpeg" alt="Beach Sand Toys" />
+                    <h3>Beach Sand Toys</h3>
+                    <p>⭐⭐⭐⭐⭐ (4.9)</p>
+                    <blockquote>"Huge hit at the beach!" – Omar K.</blockquote>
+                </div>
+                <div class="product-box">
+                    <img src="./imges/متاهة.jpg" alt="Motor Skills Set" />
+                    <h3>Motor Skills Set</h3>
+                    <p>⭐⭐⭐⭐☆ (4.4)</p>
+                    <blockquote>"Improved coordination!" – Lily S.</blockquote>
+                </div>
+                <div class="product-box">
+                    <img src="./imges/المرح2 (7).jpeg" alt="Outdoor Fun Kit" />
+                    <h3>Outdoor Fun Kit</h3>
+                    <p>⭐⭐⭐⭐⭐ (5.0)</p>
+                    <blockquote>"Durable and colorful!" – James P.</blockquote>
+                </div>
+            </div>
+            <button class="scroll-btn right" onclick="scrollCarousel(this, 1)">
+          ❯
+        </button>
+        </div>
+    </section>
+
+    <!-- ----------------------------------------------------- -->
+    <h2 class="motor-section-title">Always Delivery</h2>
+    <section id="motor-section">
+        <img id="motor" src="./imges/motor.png" alt="صورة موتور" />
+    </section>
+
+    <!-- --------------------------------------------------------- -->
+    <section class="new-section">
+        <div class="new-section-overlay">
+            <h2 class="new-title">🔥Arrived Recently🔥</h2>
+
+            <div class="new-wrapper">
+                <button class="scroll-btn left" onclick="scrollCarousel(this, -1) ">
+            ❮
+          </button>
+
+                <div class="new-container" id="new ">
+                    <div class="product-box-new">
+                        <img src="./imges/بزل2 (7).jpeg" alt="Animal Puzzle Set " />
+                        <h3>Animal Puzzle Set</h3>
+                        <p>⭐⭐⭐⭐⭐ (5.0)</p>
+                        <span class="new-label">New Product</span>
+                        <p class="price"><del>$25.00</del> <strong>$18.75</strong></p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-box-new">
+                        <img src="./imges/بزل2 (5).jpeg" alt="Animal Puzzle Set " />
+                        <h3>Animal Puzzle Set</h3>
+                        <p>⭐⭐⭐⭐⭐ (5.0)</p>
+                        <span class="new-label">New Product</span>
+                        <p class="price"><del>$25.00</del> <strong>$18.75</strong></p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-box-new">
+                        <img src="./imges/بزل2 (6).jpeg" alt="Animal Puzzle Set " />
+                        <h3>Animal Puzzle Set</h3>
+                        <p>⭐⭐⭐⭐⭐ (5.0)</p>
+                        <span class="new-label">New Product</span>
+                        <p class="price"><del>$25.00</del> <strong>$18.75</strong></p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-box-new">
+                        <img src="./imges/رسم.jpg" alt="Art & Craft Kit " />
+                        <h3>Art & Craft Kit</h3>
+                        <p>⭐⭐⭐⭐☆ (4.3)</p>
+                        <span class="new-label">New Product</span>
+                        <p class="price"><del>$35.00</del> <strong>$26.25</strong></p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-box-new">
+                        <img src="./imges/المرح2 (6).jpeg" alt="Beach Sand Toys " />
+                        <h3>Beach Sand Toys</h3>
+                        <p>⭐⭐⭐⭐⭐ (4.9)</p>
+                        <span class="new-label">New Product</span>
+                        <p class="price"><del>$30.00</del> <strong>$22.50</strong></p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-box-new">
+                        <img src="./imges/متاهة.jpg" alt="Motor Skills Set " />
+                        <h3>Motor Skills Set</h3>
+                        <p>⭐⭐⭐⭐☆ (4.4)</p>
+                        <span class="new-label">New Product</span>
+                        <p class="price"><del>$28.00</del> <strong>$21.00</strong></p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-box-new">
+                        <img src="./imges/المرح2 (2).jpeg" alt="Outdoor Fun Kit " />
+                        <h3>Outdoor Fun Kit</h3>
+                        <p>⭐⭐⭐⭐⭐ (5.0)</p>
+                        <span class="new-label">New Product</span>
+                        <p class="price"><del>$45.00</del> <strong>$33.75</strong></p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <button class="scroll-btn right" onclick="scrollCarousel(this, 1) ">
+            ❯
+          </button>
+            </div>
+        </div>
+    </section>
+    <!-- ------------------------------------------------------ -->
+    <section id="contact-section" class="contact-section">
+        <div class="contact-container">
+
+            <div class="contact-form-wrapper">
+                <h2 class="section-title">📞 Get in Touch With Us!</h2>
+                <p class="contact-description">
+                    We are here to listen to you! If you have any inquiries, feedback, or would like to get in touch, please feel free to contact us anytime.
+                </p>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required />
+                    <input type="email" placeholder="Your Email" required />
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit">Send Message 💌</button>
+                </form>
+            </div>
+
+
+            <div class="map-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3329.429947963933!2d36.278391!3d33.500946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151f17e5e2e3b4a3%3A0x7a2a2c5e2e2e2e2e!2sAl-Mazza%2C%20Damascus!5e0!3m2!1sen!2ssy!4v1695820000000"
+                    width="100%" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+            </div>
+        </div>
+    </section>
+    <!-- ----------------------------------------------------------- -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <h3 class="footer-title">ToysLand 🧸</h3>
+            <p class="footer-text">Bringing joy to every child, one toy at a time!</p>
+
+            <div class="social-icons">
+                <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.twitter.com/" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <p class="footer-bottom">© 2025 ToysLand. </p>
+    </footer>
+    <script>
+        const container = document.querySelector("#hero-slider .stars-container");
+
+        function createStar() {
+            const star = document.createElement("div");
+            star.classList.add("star");
+            star.style.top = Math.random() * container.offsetHeight + "px";
+            star.style.left = Math.random() * container.offsetWidth + "px";
+            star.style.animationDuration = (Math.random() * 2 + 1) + "s";
+            container.appendChild(star);
+        }
+
+        for (let i = 0; i < 50; i++) {
+            createStar();
+        }
+    </script>
+    <script src="main.js" defer></script>
+</body>
+
+</html>
