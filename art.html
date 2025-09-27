@@ -10,11 +10,13 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
     <body>
+
         <nav class="navbar">
             <div class="logo">🧸 ToysLand</div>
+            <div class="menu-toggle" id="menu-toggle">☰</div>
             <ul class="nav-links">
                 <li><a href="./index.html">Home</a></li>
-                <li><a href="./index.html">About Us</a></li>
+                <li><a href="#features-section">About Us</a></li>
                 <li class="dropdown">
                     <a href="#needs-section">Categories ▾</a>
                     <ul class="dropdown-menu">
@@ -26,93 +28,116 @@
                         <li><a href="./fun.html">Outdoor Fun</a></li>
                     </ul>
                 </li>
-                <li><a href="./index.html">Contact</a></li>
+
+                <li><a href="#contact-section">Contact</a></li>
                 <li>
                     <a href="./cart.html" class="cart-icon">
-    🛒 Cart <span id="cart-count">0</span>
-  </a>
+                      🛒 Cart <span id="cart-count">0</span>
+                    </a>
                 </li>
-                <li><a href="./login.html" class="login-btn">Login</a></li>
+                <li><a href="./login.html" class="login-btn">Sign in</a></li>
                 <li><a href="./regester.html" class="signup-btn">Sign Up</a></li>
             </ul>
         </nav>
 
-        <head>
-            <meta charset="UTF-8">
-            <title>Art & Craft | ToysLand</title>
-            <link rel="stylesheet" href="../styles/craft-toys.css">
-        </head>
+        <header class="craft-header">
+            <h1>🎨 Art & Craft</h1>
+            <p>Unleash creativity with our colorful and fun craft kits!</p>
+        </header>
 
-        <body>
-            <header class="craft-header">
-                <h1>🎨 Art & Craft</h1>
-                <p>Unleash creativity with our colorful and fun craft kits!</p>
-            </header>
+        <section class="craft-grid">
+            <div class="puzzle-card">
+                <img src="./imges/رسم2 (1).jpeg" alt="Animal Puzzle">
+                <h3>Art Set</h3>
+                <p>Colorful wooden puzzle for toddlers.</p>
+                <span class="puzzle-price">$12</span>
+                <button class="puzzle-buy-btn" data-name="Art Set" data-price="12" data-image="./imges/رسم2 (1).jpeg">
+                    Add to Cart
+                    </button>
+            </div>
+            <div class="puzzle-card">
+                <img src="./imges/رسم2 (2).jpeg" alt="Animal Puzzle">
+                <h3>- Paint by Number
+                </h3>
+                <p>Colorful wooden puzzle for toddlers.</p>
+                <span class="puzzle-price">$11</span>
+                <button class="puzzle-buy-btn" data-name="- Paint by Number
+                   " data-price="11" data-image="./imges/رسم2 (2).jpeg">
+                    Add to Cart
+                    </button>
+            </div>
+            <div class="puzzle-card">
+                <img src="./imges/رسم2 (3).jpeg" alt="Animal Puzzle">
+                <h3>- SketchBook
+                </h3>
+                <p>Colorful wooden puzzle for toddlers.</p>
+                <span class="puzzle-price">$15</span>
+                <button class="puzzle-buy-btn" data-name="SketchBook" data-price="15" data-image="./imges/رسم2 (3).jpeg" Add to Cart </button>
+            </div>
+            <div class="puzzle-card">
+                <img src="./imges/رسم2 (4).jpeg" alt="Animal Puzzle">
+                <h3>- Tracing Game
+                </h3>
+                <p>Colorful wooden puzzle for toddlers.</p>
+                <span class="puzzle-price">$16</span>
+                <button class="puzzle-buy-btn" data-name="- Tracing Game 
+                  " data-price="16" data-image="./imges/رسم2 (4).jpeg">
+                    Add to Cart
+                    </button>
+            </div>
+            <div class="puzzle-card">
+                <img src="./imges/رسم2 (5).jpeg" alt="Animal Puzzle">
+                <h3>- Doodle Challenge
+                </h3>
+                <p>Colorful wooden puzzle for toddlers.</p>
+                <span class="puzzle-price">$10</span>
+                <button class="puzzle-buy-btn" data-name="- Doodle Challenge 
+                 " data-price="10" data-image="./imges/رسم2 (5).jpeg">
+                    Add to Cart
+                    </button>
+            </div>
+            <div class="puzzle-card">
+                <img src="./imges/رسم2 (6).jpeg" alt="Animal Puzzle">
+                <h3>Color by Numbers</h3>
+                <p>Colorful wooden puzzle for toddlers.</p>
+                <span class="puzzle-price">$13.5</span>
+                <button class="puzzle-buy-btn" data-name="Color by Numbers" data-price="13.5" data-image="./imges/رسم2 (6).jpeg">
+                    Add to Cart
+                    </button>
+            </div>
+            <div class="puzzle-card">
+                <img src="./imges/رسم2 (7).jpeg" alt="Animal Puzzle">
+                <h3>- Draw and Guess
+                </h3>
+                <p>Colorful wooden puzzle for toddlers.</p>
+                <span class="puzzle-price">$12.9</span>
+                <button class="puzzle-buy-btn" data-name="- Draw and Guess
+                  " data-price="12.9" data-image="./imges/رسم2 (7).jpeg">
+                    Add to Cart
+                    </button>
+            </div>
+            <div class="puzzle-card">
+                <img src="./imges/رسم2 (8).jpeg" alt="Animal Puzzle">
+                <h3>- Pictionary
+                </h3>
+                <p>Colorful wooden puzzle for toddlers.</p>
+                <span class="puzzle-price">$12.99</span>
+                <button class="puzzle-buy-btn" data-name="- Pictionary
+                  " data-price="12.99" data-image="./imges/رسم2 (8).jpeg">
+                    Add to Cart
+                    </button>
+            </div>
 
-            <section class="craft-grid">
-                <div class="craft-card">
-                    <img src="./imges/رسم.jpg" alt="Painting Set">
-                    <h3>Painting Set</h3>
-                    <p>Includes brushes, paints, and canvas boards.</p>
-                    <span class="craft-price">$15.99</span>
-                    <button class="craft-buy-btn">Add to Cart</button>
-                </div>
+        </section>
 
-                <div class="craft-card">
-                    <img src="./imges/رسم.jpg" alt="DIY Bracelet Kit">
-                    <h3>DIY Bracelet Kit</h3>
-                    <p>Make your own colorful bracelets with beads and strings.</p>
-                    <span class="craft-price">$10.50</span>
-                    <button class="craft-buy-btn">Add to Cart</button>
-                </div>
 
-                <div class="craft-card">
-                    <img src="./imges/رسم.jpg" alt="Origami Starter Pack">
-                    <h3>Origami Starter Pack</h3>
-                    <p>Learn the art of paper folding with vibrant sheets.</p>
-                    <span class="craft-price">$7.25</span>
-                    <button class="craft-buy-btn">Add to Cart</button>
-                </div>
-                <div class="craft-card">
-                    <img src="./imges/رسم.jpg" alt="Origami Starter Pack">
-                    <h3>Origami Starter Pack</h3>
-                    <p>Learn the art of paper folding with vibrant sheets.</p>
-                    <span class="craft-price">$7.25</span>
-                    <button class="craft-buy-btn">Add to Cart</button>
-                </div>
-                <div class="craft-card">
-                    <img src="./imges/رسم.jpg" alt="Origami Starter Pack">
-                    <h3>Origami Starter Pack</h3>
-                    <p>Learn the art of paper folding with vibrant sheets.</p>
-                    <span class="craft-price">$7.25</span>
-                    <button class="craft-buy-btn">Add to Cart</button>
-                </div>
-                <div class="craft-card">
-                    <img src="./imges/رسم.jpg" alt="Origami Starter Pack">
-                    <h3>Origami Starter Pack</h3>
-                    <p>Learn the art of paper folding with vibrant sheets.</p>
-                    <span class="craft-price">$7.25</span>
-                    <button class="craft-buy-btn">Add to Cart</button>
-                </div>
-                <div class="craft-card">
-                    <img src="./imges/رسم.jpg" alt="Origami Starter Pack">
-                    <h3>Origami Starter Pack</h3>
-                    <p>Learn the art of paper folding with vibrant sheets.</p>
-                    <span class="craft-price">$7.25</span>
-                    <button class="craft-buy-btn">Add to Cart</button>
-                </div>
-                <div class="craft-card">
-                    <img src="./imges/رسم.jpg" alt="Origami Starter Pack">
-                    <h3>Origami Starter Pack</h3>
-                    <p>Learn the art of paper folding with vibrant sheets.</p>
-                    <span class="craft-price">$7.25</span>
-                    <button class="craft-buy-btn">Add to Cart</button>
-                </div>
-            </section>
+        <script src="main.js" defer></script>
+        <script src="./buy.js"></script>
+    </body>
 
-            </section>
-            <script src="main.js" defer></script>
-        </body>
+
+
+
 
 
 </html>

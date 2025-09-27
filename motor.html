@@ -2,19 +2,20 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8" />
     <title>Motor Skills | ToysLand</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
     <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 
 <body>
     <nav class="navbar">
         <div class="logo">🧸 ToysLand</div>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
         <ul class="nav-links">
             <li><a href="./index.html">Home</a></li>
-            <li><a href="./index.html">About Us</a></li>
+            <li><a href="#features-section">About Us</a></li>
             <li class="dropdown">
                 <a href="#needs-section">Categories ▾</a>
                 <ul class="dropdown-menu">
@@ -26,13 +27,14 @@
                     <li><a href="./fun.html">Outdoor Fun</a></li>
                 </ul>
             </li>
-            <li><a href="./index.html">Contact</a></li>
+
+            <li><a href="#contact-section">Contact</a></li>
             <li>
                 <a href="./cart.html" class="cart-icon">
-    🛒 Cart <span id="cart-count">0</span>
-  </a>
+            🛒 Cart <span id="cart-count"></span>
+          </a>
             </li>
-            <li><a href="./login.html" class="login-btn">Login</a></li>
+            <li><a href="./login.html" class="login-btn">Sign in</a></li>
             <li><a href="./regester.html" class="signup-btn">Sign Up</a></li>
         </ul>
     </nav>
@@ -42,67 +44,86 @@
     </header>
 
     <section class="motor-grid">
-        <div class="motor-card">
-            <img src="./imges/متاهة.jpg" alt="Balance Board">
-            <h3>Balance Board</h3>
-            <p>Improve balance and core strength through fun challenges.</p>
-            <span class="motor-price">$22.99</span>
-            <button class="motor-buy-btn">Add to Cart</button>
+        <div class="puzzle-card">
+            <img src="./imges/متاهة2 (1).jpeg" alt="Animal Puzzle" />
+            <h3>Bead Stringing</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$6.99</span>
+            <button class="puzzle-buy-btn" data-name="Bead Stringing" data-price="6.99" data-image="./imges/متاهة2 (1).jpeg">
+          Add to Cart
+        </button>
         </div>
-
-        <div class="motor-card">
-            <img src="./imges/متاهة.jpg" alt="Jumping Rope Set">
-            <h3>Jumping Rope Set</h3>
-            <p>Classic fun that boosts agility and endurance.</p>
-            <span class="motor-price">$6.50</span>
-            <button class="motor-buy-btn">Add to Cart</button>
+        <div class="puzzle-card">
+            <img src="./imges/متاهة2 (2).jpeg" alt="Animal Puzzle" />
+            <h3>- Play-Doh Sculpting</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$10.99</span>
+            <button class="puzzle-buy-btn" data-name="- Play-Doh Sculpting
+" data-price="10.99" data-image="./imges/متاهة2 (2).jpeg">
+          Add to Cart
+        </button>
         </div>
-
-        <div class="motor-card">
-            <img src="./imges/متاهة.jpg" alt="Obstacle Course Kit">
-            <h3>Obstacle Course Kit</h3>
-            <p>Set up indoor or outdoor challenges for active play.</p>
-            <span class="motor-price">$18.75</span>
-            <button class="motor-buy-btn">Add to Cart</button>
+        <div class="puzzle-card">
+            <img src="./imges/متاهة2 (3).jpeg" alt="Animal Puzzle" />
+            <h3>Lacing Cards</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$1.99</span>
+            <button class="puzzle-buy-btn" data-name="Lacing Cards" data-price="1.99" data-image="./imges/متاهة2 (3).jpeg">
+          Add to Cart
+        </button>
         </div>
-        <div class="motor-card">
-            <img src="./imges/متاهة.jpg" alt="Obstacle Course Kit">
-            <h3>Obstacle Course Kit</h3>
-            <p>Set up indoor or outdoor challenges for active play.</p>
-            <span class="motor-price">$18.75</span>
-            <button class="motor-buy-btn">Add to Cart</button>
+        <div class="puzzle-card">
+            <img src="./imges/متاهة2 (4).jpeg" alt="Animal Puzzle" />
+            <h3>- Peg Boards</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$9.99</span>
+            <button class="puzzle-buy-btn" data-name="- Peg Boards
+" data-price="9.99" data-image="./imges/متاهة2 (4).jpeg">
+          Add to Cart
+        </button>
         </div>
-        <div class="motor-card">
-            <img src="./imges/متاهة.jpg" alt="Obstacle Course Kit">
-            <h3>Obstacle Course Kit</h3>
-            <p>Set up indoor or outdoor challenges for active play.</p>
-            <span class="motor-price">$18.75</span>
-            <button class="motor-buy-btn">Add to Cart</button>
+        <div class="puzzle-card">
+            <img src="./imges/متاهة2 (5).jpeg" alt="Animal Puzzle" />
+            <h3>- Finger Painting</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$3.99</span>
+            <button class="puzzle-buy-btn" data-name="- Finger Painting
+" data-price="3.99" data-image="./imges/متاهة2 (5).jpeg">
+          Add to Cart
+        </button>
         </div>
-        <div class="motor-card">
-            <img src="./imges/متاهة.jpg" alt="Obstacle Course Kit">
-            <h3>Obstacle Course Kit</h3>
-            <p>Set up indoor or outdoor challenges for active play.</p>
-            <span class="motor-price">$18.75</span>
-            <button class="motor-buy-btn">Add to Cart</button>
+        <div class="puzzle-card">
+            <img src="./imges/متاهة2 (6).jpeg" alt="Animal Puzzle" />
+            <h3>Animal Puzzle</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$11.99</span>
+            <button class="puzzle-buy-btn" data-name="Animal Puzzle" data-price="11.99" data-image="./imges/متاهة2 (6).jpeg">
+          Add to Cart
+        </button>
         </div>
-        <div class="motor-card">
-            <img src="./imges/متاهة.jpg" alt="Obstacle Course Kit">
-            <h3>Obstacle Course Kit</h3>
-            <p>Set up indoor or outdoor challenges for active play.</p>
-            <span class="motor-price">$18.75</span>
-            <button class="motor-buy-btn">Add to Cart</button>
+        <div class="puzzle-card">
+            <img src="./imges/متاهة2 (7).jpeg" alt="Animal Puzzle" />
+            <h3>- Puzzle Assembly</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$16.99</span>
+            <button class="puzzle-buy-btn" data-name="- Puzzle Assembly
+               " data-price="16.99" data-image="./imges/متاهة2 (7).jpeg">
+          Add to Cart
+        </button>
         </div>
-        <div class="motor-card">
-            <img src="./imges/متاهة.jpg" alt="Obstacle Course Kit">
-            <h3>Obstacle Course Kit</h3>
-            <p>Set up indoor or outdoor challenges for active play.</p>
-            <span class="motor-price">$18.75</span>
-            <button class="motor-buy-btn">Add to Cart</button>
+        <div class="puzzle-card">
+            <img src="./imges/متاهة2 (1).jpeg" alt="Animal Puzzle" />
+            <h3>Sticker Matching Game</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$12.5</span>
+            <button class="puzzle-buy-btn" data-name="Sticker Matching Game" data-price="12.5" data-image="./imges/متاهة2 (1).jpeg">
+          Add to Cart
+        </button>
         </div>
     </section>
 
-    <script src="main.js" defer></script>
+    <script src="./main.js" defer></script>
+    <script src="./buy.js"></script>
 </body>
 
 </html>

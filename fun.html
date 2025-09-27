@@ -12,9 +12,10 @@
 <body>
     <nav class="navbar">
         <div class="logo">🧸 ToysLand</div>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
         <ul class="nav-links">
             <li><a href="./index.html">Home</a></li>
-            <li><a href="./index.html">About Us</a></li>
+            <li><a href="#features-section">About Us</a></li>
             <li class="dropdown">
                 <a href="#needs-section">Categories ▾</a>
                 <ul class="dropdown-menu">
@@ -26,13 +27,14 @@
                     <li><a href="./fun.html">Outdoor Fun</a></li>
                 </ul>
             </li>
-            <li><a href="./index.html">Contact</a></li>
+
+            <li><a href="#contact-section">Contact</a></li>
             <li>
                 <a href="./cart.html" class="cart-icon">
-    🛒 Cart <span id="cart-count">0</span>
+    🛒 Cart <span id="cart-count"></span>
   </a>
             </li>
-            <li><a href="./login.html" class="login-btn">Login</a></li>
+            <li><a href="./login.html" class="login-btn">Sign in</a></li>
             <li><a href="./regester.html" class="signup-btn">Sign Up</a></li>
         </ul>
     </nav>
@@ -42,68 +44,83 @@
     </header>
 
     <section class="outdoor-grid">
-        <div class="outdoor-card">
-            <img src="./imges/المرح2 (8).jpeg" alt="Frisbee Set">
-            <h3>Frisbee Set</h3>
-            <p>Perfect for parks, beaches, and backyard fun.</p>
-            <span class="outdoor-price">$5.99</span>
-            <button class="outdoor-buy-btn">Add to Cart</button>
+        <div class="puzzle-card">
+            <img src="./imges/المرح2 (1).jpeg" alt="Animal Puzzle">
+            <h3>Jumping Frogs</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$11.99</span>
+            <button class="puzzle-buy-btn" data-name="Jumping Frogs" data-price="11.99" data-image="./imges/المرح2 (1).jpeg">
+                    Add to Cart
+                    </button>
         </div>
-
-        <div class="outdoor-card">
-            <img src="./imges/المرح2 (7).jpeg" alt="Bubble Blaster">
+        <div class="puzzle-card">
+            <img src="./imges/المرح2 (2).jpeg" alt="Animal Puzzle">
+            <h3>Obstacle Course Kit</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$14.83</span>
+            <button class="puzzle-buy-btn" data-name="Obstacle Course Kit" data-price="14.83" data-image="./imges/المرح2 (2).jpeg">
+                    Add to Cart
+                    </button>
+        </div>
+        <div class="puzzle-card">
+            <img src="./imges/المرح2 (3).jpeg" alt="Animal Puzzle">
+            <h3>Parachute Play</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$22.19</span>
+            <button class="puzzle-buy-btn" data-name="Parachute Play" data-price="22.19" data-image="./imges/المرح2 (3).jpeg">
+                    Add to Cart
+                    </button>
+        </div>
+        <div class="puzzle-card">
+            <img src="./imges/المرح2 (4).jpeg" alt="Animal Puzzle">
+            <h3>Sack Race Set</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$32.19</span>
+            <button class="puzzle-buy-btn" data-name="Sack Race Set" data-price="32.19" data-image="./imges/المرح2 (4).jpeg">
+                    Add to Cart
+                    </button>
+        </div>
+        <div class="puzzle-card">
+            <img src="./imges/المرح2 (5).jpeg" alt="Animal Puzzle">
             <h3>Bubble Blaster</h3>
-            <p>Fill the air with magical bubbles!</p>
-            <span class="outdoor-price">$9.50</span>
-            <button class="outdoor-buy-btn">Add to Cart</button>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$10.99</span>
+            <button class="puzzle-buy-btn" data-name="Bubble Blaster" data-price="10.99" data-image="./imges/المرح2 (5).jpeg">
+                    Add to Cart
+            </button>
+        </div>
+        <div class="puzzle-card">
+            <img src="./imges/المرح2 (6).jpeg" alt="Animal Puzzle">
+            <h3>Duck Fishing Game</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$17.9</span>
+            <button class="puzzle-buy-btn" data-name="Duck Fishing Game" data-price="17.9" data-image="./imges/المرح2 (6).jpeg">
+                    Add to Cart
+            </button>
+        </div>
+        <div class="puzzle-card">
+            <img src="./imges/المرح2 (7).jpeg" alt="Animal Puzzle">
+            <h3>Bean Bag Toss</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$11.81</span>
+            <button class="puzzle-buy-btn" data-name="Bean Bag Toss" data-price="11.81" data-image="./imges/المرح2 (7).jpeg">
+                    Add to Cart
+                    </button>
+        </div>
+        <div class="puzzle-card">
+            <img src="./imges/المرح2 (8).jpeg" alt="Animal Puzzle">
+            <h3>Ring Toss</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$14.49</span>
+            <button class="puzzle-buy-btn" data-name="Ring Toss" data-price="14.49" data-image="./imges/المرح2 (8).jpeg">
+                    Add to Cart
+                    </button>
         </div>
 
-        <div class="outdoor-card">
-            <img src="./imges/المرح2 (6).jpeg" alt="Mini Slide">
-            <h3>Mini Slide</h3>
-            <p>Safe and fun slide for toddlers and preschoolers.</p>
-            <span class="outdoor-price">$24.75</span>
-            <button class="outdoor-buy-btn">Add to Cart</button>
-        </div>
-        <div class="outdoor-card">
-            <img src="./imges/المرح2 (5).jpeg" alt="Mini Slide">
-            <h3>Mini Slide</h3>
-            <p>Safe and fun slide for toddlers and preschoolers.</p>
-            <span class="outdoor-price">$24.75</span>
-            <button class="outdoor-buy-btn">Add to Cart</button>
-        </div>
-        <div class="outdoor-card">
-            <img src="./imges/المرح2 (4).jpeg" alt="Mini Slide">
-            <h3>Mini Slide</h3>
-            <p>Safe and fun slide for toddlers and preschoolers.</p>
-            <span class="outdoor-price">$24.75</span>
-            <button class="outdoor-buy-btn">Add to Cart</button>
-        </div>
-        <div class="outdoor-card">
-            <img src="./imges/المرح2 (3).jpeg" alt="Mini Slide">
-            <h3>Mini Slide</h3>
-            <p>Safe and fun slide for toddlers and preschoolers.</p>
-            <span class="outdoor-price">$24.75</span>
-            <button class="outdoor-buy-btn">Add to Cart</button>
-        </div>
-        <div class="outdoor-card">
-            <img src="./imges/المرح2 (2).jpeg" alt="Mini Slide">
-            <h3>Mini Slide</h3>
-            <p>Safe and fun slide for toddlers and preschoolers.</p>
-            <span class="outdoor-price">$24.75</span>
-            <button class="outdoor-buy-btn">Add to Cart</button>
-        </div>
-        <div class="outdoor-card">
-            <img src="./imges/المرح2 (1).jpeg" alt="Mini Slide">
-            <h3>Mini Slide</h3>
-            <p>Safe and fun slide for toddlers and preschoolers.</p>
-            <span class="outdoor-price">$24.75</span>
-            <button class="outdoor-buy-btn">Add to Cart</button>
-        </div>
     </section>
 
-
     <script src="main.js" defer></script>
+    <script src="./buy.js"></script>
 
 </body>
 

@@ -13,9 +13,11 @@
 <body>
     <nav class="navbar">
         <div class="logo">🧸 ToysLand</div>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+
         <ul class="nav-links">
             <li><a href="./index.html">Home</a></li>
-            <li><a href="./index.html">About Us</a></li>
+            <li><a href="#features-section">About Us</a></li>
             <li class="dropdown">
                 <a href="#needs-section">Categories ▾</a>
                 <ul class="dropdown-menu">
@@ -28,33 +30,18 @@
                 </ul>
             </li>
 
-            <li><a href="./index.html">Contact</a></li>
+            <li><a href="#contact-section">Contact</a></li>
             <li>
                 <a href="./cart.html" class="cart-icon">
-    🛒 Cart <span id="cart-count">0</span>
+    🛒 Cart <span id="cart-count"></span>
   </a>
             </li>
-            <li><a href="./login.html" class="login-btn">Login</a></li>
+            <li><a href="./login.html" class="login-btn">Sign in</a></li>
             <li><a href="./regester.html" class="signup-btn">Sign Up</a></li>
         </ul>
     </nav>
 
     <section id="hero-slider" class="hero-slider">
-        <!-- <div class="floating-toy float-up-down" style="top: 15%; left: 40px">
-            🧸
-        </div>
-
-        <div class="floating-toy float-rotate" style="top: 70%; left: 20px">
-            🧸
-        </div>
-
-        <div class="floating-toy float-up-down" style="top: 10%; right: 50px">
-            🧸
-        </div>
-
-        <div class="floating-toy float-rotate" style="top: 80%; right: 30px">
-            🧸
-        </div> -->
 
         <button class="slider-btn prev-btn">❮</button>
         <button class="slider-btn next-btn">❯</button>
@@ -329,6 +316,21 @@
             createStar();
         }
     </script>
+    <script>
+        const toggle = document.getElementById('menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        const dropdown = document.querySelector('.dropdown');
+
+        toggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        dropdown.addEventListener('click', (e) => {
+            e.stopPropagation();
+            dropdown.classList.toggle('open');
+        });
+    </script>
+
     <script src="main.js" defer></script>
 </body>
 

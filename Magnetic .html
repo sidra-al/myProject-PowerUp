@@ -13,9 +13,10 @@
 <body>
     <nav class="navbar">
         <div class="logo">🧸 ToysLand</div>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
         <ul class="nav-links">
             <li><a href="./index.html">Home</a></li>
-            <li><a href="./index.html">About Us</a></li>
+            <li><a href="#features-section">About Us</a></li>
             <li class="dropdown">
                 <a href="#needs-section">Categories ▾</a>
                 <ul class="dropdown-menu">
@@ -27,13 +28,14 @@
                     <li><a href="./fun.html">Outdoor Fun</a></li>
                 </ul>
             </li>
-            <li><a href="./index.html">Contact</a></li>
+
+            <li><a href="#contact-section">Contact</a></li>
             <li>
                 <a href="./cart.html" class="cart-icon">
-    🛒 Cart <span id="cart-count">0</span>
-  </a>
+              🛒 Cart <span id="cart-count"></span>
+             </a>
             </li>
-            <li><a href="./login.html" class="login-btn">Login</a></li>
+            <li><a href="./login.html" class="login-btn">Sign in</a></li>
             <li><a href="./regester.html" class="signup-btn">Sign Up</a></li>
         </ul>
     </nav>
@@ -43,67 +45,85 @@
     </header>
 
     <section class="magnetic-grid">
-        <div class="magnetic-card">
-            <img src="./imges/مغناطيس2 (1).jpeg" alt="Magnetic Building Blocks">
-            <h3>Magnetic Building Blocks</h3>
-            <p>Create endless shapes and structures!</p>
-            <span class="magnetic-price">$19.99</span>
-            <button class="magnetic-buy-btn">Add to Cart</button>
+        <div class="puzzle-card">
+            <img src="./imges/مغناطيس2 (1).jpeg" alt="Animal Puzzle">
+            <h3>Magnetic Fraction Circles</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$17.99</span>
+            <button class="puzzle-buy-btn" data-name="Magnetic Fraction Circles" data-price="17.99" data-image="./imges/مغناطيس2 (1).jpeg">
+                    Add to Cart
+                    </button>
         </div>
-
-        <div class="magnetic-card">
-            <img src="./imges/مغناطيس2 (2).jpeg" alt="Magnetic Letters">
+        <div class="puzzle-card">
+            <img src="./imges/مغناطيس2 (2).jpeg" alt="Animal Puzzle">
+            <h3>Magnetic Maze Board</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$15</span>
+            <button class="puzzle-buy-btn" data-name="Magnetic Maze Board" data-price="15" data-image="./imges/مغناطيس2 (2).jpeg">
+                    Add to Cart
+                    </button>
+        </div>
+        <div class="puzzle-card">
+            <img src="./imges/مغناطيس2 (3).jpeg" alt="Animal Puzzle">
+            <h3>Magnetic Matching Game</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$11.3</span>
+            <button class="puzzle-buy-btn" data-name="Magnetic Matching Game" data-price="11.3" data-image="./imges/مغناطيس2 (3).jpeg">
+                    Add to Cart
+                    </button>
+        </div>
+        <div class="puzzle-card">
+            <img src="./imges/مغناطيس2 (4).jpeg" alt="Animal Puzzle">
+            <h3>Magnetic Clock Puzzle</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$12.99</span>
+            <button class="puzzle-buy-btn" data-name="Magnetic Clock Puzzle" data-price="12.99" data-image="./imges/مغناطيس2 (4).jpeg">
+                    Add to Cart
+                    </button>
+        </div>
+        <div class="puzzle-card">
+            <img src="./imges/مغناطيس2 (5).jpeg" alt="Animal Puzzle">
+            <h3>Magnetic Calendar</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$14.95</span>
+            <button class="puzzle-buy-btn" data-name="Magnetic Calendar" data-price="14.95" data-image="./imges/مغناطيس2 (5).jpeg">
+                    Add to Cart
+                    </button>
+        </div>
+        <div class="puzzle-card">
+            <img src="./imges/مغناطيس2 (6).jpeg" alt="Animal Puzzle">
+            <h3>Magnetic Shapes</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$11.2</span>
+            <button class="puzzle-buy-btn" data-name="Magnetic Shapes" data-price="11.2" data-image="./imges/مغناطيس2 (6).jpeg">
+                    Add to Cart
+                    </button>
+        </div>
+        <div class="puzzle-card">
+            <img src="./imges/مغناطيس2 (7).jpeg" alt="Animal Puzzle">
+            <h3>Magnetic Numbers</h3>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$13.4</span>
+            <button class="puzzle-buy-btn" data-name="Magnetic Numbers" data-price="13.4" data-image="./imges/مغناطيس2 (7).jpeg">
+                    Add to Cart
+                    </button>
+        </div>
+        <div class="puzzle-card">
+            <img src="./imges/مغناطيس2 (8).jpeg" alt="Animal Puzzle">
             <h3>Magnetic Letters</h3>
-            <p>Learn the alphabet with colorful magnets.</p>
-            <span class="magnetic-price">$11.50</span>
-            <button class="magnetic-buy-btn">Add to Cart</button>
+            <p>Colorful wooden puzzle for toddlers.</p>
+            <span class="puzzle-price">$5.13</span>
+            <button class="puzzle-buy-btn" data-name="Magnetic Letters" data-price="5.13" data-image="./imges/مغناطيس2 (8).jpeg">
+                    Add to Cart
+                    </button>
         </div>
 
-        <div class="magnetic-card">
-            <img src="./imges/مغناطيس2 (3).jpeg" alt="Magnetic Maze Game">
-            <h3>Magnetic Maze Game</h3>
-            <p>Guide the ball through the maze using magnetic wands.</p>
-            <span class="magnetic-price">$16.75</span>
-            <button class="magnetic-buy-btn">Add to Cart</button>
-        </div>
-        <div class="magnetic-card">
-            <img src="./imges/مغناطيس2 (4).jpeg" alt="Magnetic Maze Game">
-            <h3>Magnetic Maze Game</h3>
-            <p>Guide the ball through the maze using magnetic wands.</p>
-            <span class="magnetic-price">$16.75</span>
-            <button class="magnetic-buy-btn">Add to Cart</button>
-        </div>
-        <div class="magnetic-card">
-            <img src="./imges/مغناطيس2 (5).jpeg" alt="Magnetic Maze Game">
-            <h3>Magnetic Maze Game</h3>
-            <p>Guide the ball through the maze using magnetic wands.</p>
-            <span class="magnetic-price">$16.75</span>
-            <button class="magnetic-buy-btn">Add to Cart</button>
-        </div>
-        <div class="magnetic-card">
-            <img src="./imges/مغناطيس2 (6).jpeg" alt="Magnetic Maze Game">
-            <h3>Magnetic Maze Game</h3>
-            <p>Guide the ball through the maze using magnetic wands.</p>
-            <span class="magnetic-price">$16.75</span>
-            <button class="magnetic-buy-btn">Add to Cart</button>
-        </div>
-        <div class="magnetic-card">
-            <img src="./imges/مغناطيس2 (7).jpeg" alt="Magnetic Maze Game">
-            <h3>Magnetic Maze Game</h3>
-            <p>Guide the ball through the maze using magnetic wands.</p>
-            <span class="magnetic-price">$16.75</span>
-            <button class="magnetic-buy-btn">Add to Cart</button>
-        </div>
-        <div class="magnetic-card">
-            <img src="./imges/مغناطيس2 (8).jpeg" alt="Magnetic Maze Game">
-            <h3>Magnetic Maze Game</h3>
-            <p>Guide the ball through the maze using magnetic wands.</p>
-            <span class="magnetic-price">$16.75</span>
-            <button class="magnetic-buy-btn">Add to Cart</button>
-        </div>
     </section>
     <script src="main.js" defer></script>
-
+    <script src="./buy.js"></script>
 </body>
+
+
+
 
 </html>

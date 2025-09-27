@@ -4,19 +4,18 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cart - ToysLand</title>
+    <title>Your Cart - ToysLand</title>
     <link rel="stylesheet" href="style.css" />
     <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-
 </head>
 
 <body>
     <nav class="navbar">
         <div class="logo">🧸 ToysLand</div>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
         <ul class="nav-links">
             <li><a href="./index.html">Home</a></li>
-            <li><a href="./index.html">About Us</a></li>
+            <li><a href="#features-section">About Us</a></li>
             <li class="dropdown">
                 <a href="#needs-section">Categories ▾</a>
                 <ul class="dropdown-menu">
@@ -29,13 +28,13 @@
                 </ul>
             </li>
 
-            <li><a href="./index.html">Contact</a></li>
+            <li><a href="#contact-section">Contact</a></li>
             <li>
                 <a href="./cart.html" class="cart-icon">
-    🛒 Cart <span id="cart-count">0</span>
+    🛒 Cart <span id="cart-count"></span>
   </a>
             </li>
-            <li><a href="./login.html" class="login-btn">Login</a></li>
+            <li><a href="./login.html" class="login-btn">Sign in</a></li>
             <li><a href="./regester.html" class="signup-btn">Sign Up</a></li>
         </ul>
     </nav>
@@ -58,84 +57,72 @@
                     </tr>
                 </thead>
                 <tbody id="cart-items">
-                    <tr>
-                        <td><img src="./imges/بزل.jpg" alt="Animal Puzzle" style="width:80px; border-radius:8px;"><br>Animal Puzzle</td>
-                        <td>$<span class="price">12.99</span></td>
-                        <td>
-                            <button class="qty-btn" onclick="changeQty(this, -1)">➖</button>
-                            <span class="qty-value">1</span>
-                            <button class="qty-btn" onclick="changeQty(this, 1)">➕</button>
-                        </td>
-                        <td>$<span class="item-total">12.99</span></td>
-                        <td><button class="remove-btn" onclick="removeRow(this)">🗑️</button></td>
-                    </tr>
-                    <tr>
-                        <td><img src="./imges/بزل.jpg" alt="Alphabet Puzzle" style="width:80px; border-radius:8px;"><br>Alphabet Puzzle</td>
-                        <td>$<span class="price">9.99</span></td>
-                        <td>
-                            <button class="qty-btn" onclick="changeQty(this, -1)">➖</button>
-                            <span class="qty-value">2</span>
-                            <button class="qty-btn" onclick="changeQty(this, 1)">➕</button>
-                        </td>
-                        <td>$<span class="item-total">19.98</span></td>
-                        <td><button class="remove-btn" onclick="removeRow(this)">🗑️</button></td>
-                    </tr>
-                    <tr>
-                        <td><img src="./imges/بزل.jpg" alt="3D Puzzle Cube" style="width:80px; border-radius:8px;"><br>3D Puzzle Cube</td>
-                        <td>$<span class="price">14.50</span></td>
-                        <td>
-                            <button class="qty-btn" onclick="changeQty(this, -1)">➖</button>
-                            <span class="qty-value">1</span>
-                            <button class="qty-btn" onclick="changeQty(this, 1)">➕</button>
-                        </td>
-                        <td>$<span class="item-total">14.50</span></td>
-                        <td><button class="remove-btn" onclick="removeRow(this)">🗑️</button></td>
-                    </tr>
+
                 </tbody>
             </table>
             <div class="cart-summary">
-                <h3>Total: <span id="cart-total">$47.47</span></h3>
+                <h3>Total: <span id="cart-total">$0.00</span></h3>
                 <button class="checkout-btn">Proceed to Checkout</button>
             </div>
         </div>
     </section>
 
+
     <script>
-        function updateCartTotal() {
-            let total = 0;
-            document.querySelectorAll(".item-total").forEach(el => {
-                total += parseFloat(el.textContent);
+        function renderCart() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const tbody = document.getElementById('cart-items');
+            tbody.innerHTML = '';
+
+            cart.forEach((item, index) => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+          <td><img src="${item.image}" style="width:80px; border-radius:8px;"><br>${item.name}</td>
+          <td>$<span class="price">${item.price.toFixed(2)}</span></td>
+          <td>
+            <button class="qty-btn" onclick="changeQty(${index}, -1)">➖</button>
+            <span class="qty-value">${item.qty}</span>
+            <button class="qty-btn" onclick="changeQty(${index}, 1)">➕</button>
+          </td>
+          <td>$<span class="item-total">${(item.price * item.qty).toFixed(2)}</span></td>
+          <td><button class="remove-btn" onclick="removeRow(${index})">🗑️</button></td>
+        `;
+                tbody.appendChild(row);
             });
+
+            updateCartTotal();
+        }
+
+        function updateCartTotal() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            let total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
             document.getElementById("cart-total").textContent = `$${total.toFixed(2)}`;
         }
 
-        function changeQty(button, delta) {
-            const row = button.closest("tr");
-            const qtySpan = row.querySelector(".qty-value");
-            let qty = parseInt(qtySpan.textContent);
-            qty += delta;
-            if (qty < 1) qty = 1;
-            qtySpan.textContent = qty;
-
-            const price = parseFloat(row.querySelector(".price").textContent);
-            const itemTotal = row.querySelector(".item-total");
-            itemTotal.textContent = (price * qty).toFixed(2);
-
-            updateCartTotal();
+        function changeQty(index, delta) {
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart[index].qty += delta;
+            if (cart[index].qty < 1) cart[index].qty = 1;
+            localStorage.setItem('cart', JSON.stringify(cart));
+            renderCart();
         }
 
-        function removeRow(button) {
-            const row = button.closest("tr");
-            row.remove();
-            updateCartTotal();
+        function removeRow(index) {
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.splice(index, 1);
+            localStorage.setItem('cart', JSON.stringify(cart));
+            renderCart();
         }
 
+        document.addEventListener("DOMContentLoaded", renderCart);
 
-        document.addEventListener("DOMContentLoaded", updateCartTotal);
         document.querySelector(".checkout-btn").addEventListener("click", () => {
-            alert("Your order has been placed successfully!");
+            alert("✅ Order confirmed! Thank you for shopping with us.");
+            localStorage.removeItem("cart");
+            renderCart();
         });
     </script>
+
 </body>
 
 </html>
